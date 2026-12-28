@@ -1,0 +1,6 @@
+{
+  "name": "PitchMeet",
+  "description": "Mobile-first video meeting app with zero sign-up, instant invite links, and a host-only live sales coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
